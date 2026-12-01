@@ -362,7 +362,7 @@ function sendAccessError(res, accessContext, asJson = false) {
 // Artifact HTML (/raw, /embed) executes author-supplied scripts. Serving it
 // same-origin lets those scripts drive first-party mutations (save, annotations,
 // forms) with the viewer's own credentials. The CSP sandbox forces an opaque
-// origin; allow-same-origin must never be added (ADR-92 B1 + operator decision).
+// origin; allow-same-origin must never be added.
 const ARTIFACT_SANDBOX = 'sandbox allow-scripts allow-forms allow-popups';
 
 // The /embed document additionally gets click-gated top navigation so the link

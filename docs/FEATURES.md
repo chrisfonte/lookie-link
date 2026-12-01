@@ -77,9 +77,9 @@ Supported extensions: `.m4a`, `.mp3`, `.wav`, `.aif`, `.aiff`, `.ogg`, `.oga`, `
 All three of these link forms render as a player:
 
 ```markdown
-[NotebookLM overview](./notebooks/2026-05-12-cruz-meeting.m4a)
-[NotebookLM overview](~/my-repo/notebooks/2026-05-12-cruz-meeting.m4a)
-[NotebookLM overview](http://<your-lookie-host>/view/my-repo/notebooks/2026-05-12-cruz-meeting.m4a)
+[NotebookLM overview](./notebooks/sample-meeting.m4a)
+[NotebookLM overview](~/my-repo/notebooks/sample-meeting.m4a)
+[NotebookLM overview](http://<your-lookie-host>/view/my-repo/notebooks/sample-meeting.m4a)
 ```
 
 Browsing an audio file directly at `/view/<repo>/<path>.<audio-ext>` renders the waveform player page: a peaks waveform per channel, zoom, scrubbing, loop, playback speed, a **Download** link and file metadata (size, mtime). The waveform needs `ffmpeg` and `ffprobe` (see System dependencies in the README); without them the page still plays the file. Query parameters: `?template=<id>` picks the marker template, `?record=<recordId>` opens a specific saved set, `?t=<seconds>` starts the playhead there.
