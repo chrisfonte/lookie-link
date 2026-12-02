@@ -189,7 +189,7 @@ All notable changes to the Ops HTML Kit.
 ## v1.17 (2026-07-29)
 
 - Promoted the generic Lookie `scheme-follow-fix` variable sets (12 viewer schemes × light/dark) from per-page style blocks (cruise gallery, venue catalog) into `kit.css` — pages with `data-lookie-follow-theme` now follow every Lookie scheme with no private copy of the block; page-brand schemes remain page-scoped.
-- README: theme-follow is now the documented DEFAULT for new deliverables (fixed-brand is the exception), and added the stale-inline hazard check (`grep 'lookie-annotate-btn'` on the built page) after a Syncthing-lagged kit.css shipped a page without the v1.16 annotation-hiding rules.
+- README: theme-follow is now the documented DEFAULT for new deliverables (fixed-brand is the exception), and added the stale-inline hazard check (`grep 'lookie-annotate-btn'` on the built page) after an out-of-date copy of kit.css produced a page without the v1.16 annotation-hiding rules.
 
 ## v1.16 — 2026-07-29
 - Promoted the living cruise-gallery pattern into the shared Kit: `.gallery-dense` provides a fluid venue/trip contact sheet with consistent 4:3 crops and clean single-column collapse.
@@ -204,7 +204,7 @@ All notable changes to the Ops HTML Kit.
 - README (same-day addition): verification guidance gained the **token spot-check** rule — confirm a kit CSS variable computes non-empty on the live surface, because CSS error recovery can silently drop the `:root` token block (one corrupt byte between comments killed all tokens in a script-assembled deck; screenshots looked plausibly themed while text was invisible-until-selected in some viewer themes; `?validate=1` does not parse CSS).
 - **Slides layer** added to `kit.css`: `body.deck` context, `slide` sections with `slide--cover/divider/statement/end` layouts, `slide-canvas`, `deck-hint`, `aside.notes` speaker notes. Three render tiers from one file, zero JavaScript: stacked document (default; `min-height:min(100svh,640px)` — capped because auto-sized iframes explode uncapped viewport units), scroll-snap deck on landscape ≥700px (root snap, 16:9 canvas sized `min(94vw, 94svh·16/9)`, all type in `cqi` so the composition scales like an image), and 1280×720 print pages (deck pages add their own `@media print{@page{size:1280px 720px;margin:0}}` — `@page` cannot be scoped in shared CSS; export via headless Chromium `--print-to-pdf`).
 - README: Presentation/slide-deck scenario row + component-list entry; EXAMPLES gained a slides section.
-- Provenance: promoted from the first proof deck (10 slides, three-tier validation: Lookie render, full-screen snap, 10-page PDF at 960×540pt). Technique research: developer-tools/uiux-design/html-css-slide-decks in the public research corpus.
+- Provenance: promoted from the first proof deck (10 slides, three-tier validation: Lookie render, full-screen snap, 10-page PDF at 960×540pt).
 
 ## v1.12 — 2026-07-05
 - README: added the **Local venue / place guide** recipe row (details.place with id anchors, .rating, venue photos, transit line per venue, schematic SVG area map, anchor-linked comparison table) — extracted from the Columbia SC yoga guide.
@@ -233,7 +233,7 @@ All notable changes to the Ops HTML Kit.
 - Added the YAML `sections:` mirror contract for agent and Lookie metadata access.
 
 ## v1.6 — 2026-06-29
-- Added provenance link from the company/job research packet recipe to the public Company & Position Research Document Structure methodology research.
+- Added provenance link from the company/job research packet recipe to a document-structure methodology note.
 - Aligned rich HTML packets with the same section-order expectations as the standards docs.
 
 ## v1.5 — 2026-06-29
